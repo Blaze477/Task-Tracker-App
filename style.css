@@ -1,0 +1,135 @@
+body{
+    background-color: red;
+}
+h1 {
+color: white;
+}
+.taskInput{
+    border: 3px solid silver;
+    padding: 2px 2px;
+}
+.submitBtn{
+    background-color: purple;
+    color: white;
+    border-radius: 30px;
+    padding: 4px 4px;
+}
+.heading {
+    color: gold;
+}
+.taskList{
+    list-style-type: decimal;
+}
+li{
+    background-color: aqua;
+    margin-bottom: 10px;
+    padding: 5px 5px;
+    display: flex;
+    gap: 10px;
+}
+.edit {
+    background-color: brown;
+    color: white;
+    border-radius: 30px;
+    padding: 5px 5px;
+}
+.delete {
+    background-color: chocolate;
+    color: white;
+    border-radius: 30px;
+    padding: 5px 5px;
+}
+.input {
+    padding: 5px 5px;
+    border: 3px solid black;
+}
+.save {
+    background-color: darkviolet;
+}
+
+
+@media screen and (max-width: 375px) {
+        .container{
+            flex-direction: column;
+        }
+    }
+    @media screen and (max-width: 414px){
+        .container{
+            flex-direction: column;
+        }
+    }
+    @media screen and (max-width: 390px) {
+        .container{
+            flex-direction: column;
+        }
+    }
+    @media screen and (max-width: 430px) {
+        .container{
+            flex-direction: column;
+        }
+    }
+ @media screen and (max-width: 412px) {
+        .container{
+            flex-direction: column;
+        }
+    }
+ @media screen and (max-width: 360px) {
+        .container{
+            flex-direction: column;
+        }
+    }
+ @media screen and (max-width: 412px) {
+        .container{
+            flex-direction: column;
+        }
+    }
+ @media screen and (max-width: 768px) {
+        .container{
+            flex-direction: column;
+        }
+    }
+ @media screen and (max-width: 820px) {
+        .container{
+            flex-direction: column;
+        }
+    }
+ @media screen and (max-width: 1024px) {
+        .container{
+            flex-direction: column;
+        }
+    }
+ @media screen and (max-width: 912px) {
+        .container{
+            flex-direction: column;
+        }
+    }
+ @media screen and (max-width: 540px) {
+        .container{
+            flex-direction: column;
+        }
+    }
+ @media screen and (max-width: 344px) {
+        .container{
+            flex-direction: column;
+        }
+    }
+ @media screen and (max-width: 853px) {
+        .container{
+            flex-direction: column;
+        }
+    }
+ @media screen and (max-width: 412px) {
+        .container{
+            flex-direction: column;
+        }
+    }
+ @media screen and (max-width: 1024px) {
+        .container{
+            flex-direction: column;
+        }
+    }
+ @media screen and (max-width: 1280px) {
+        .container{
+            flex-direction: column;
+        }
+    }
